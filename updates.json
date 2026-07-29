@@ -21,6 +21,16 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "1.5.0",
+          "update_link": "https://p43g-1.github.io/cookie-keeper/cookie_keeper-1.5.0.xpi",
+          "update_hash": "sha256:849b9e5a12982ebdc42fa542111b88a983d72dbb9b0a15b775ebd269adbc6516",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
