@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "cookie-keeper@p43g.arubanet.com": {
+      "updates": [
+        {
+          "version": "1.3.0",
+          "update_link": "https://p43g-1.github.io/cookie-keeper/cookie_keeper-1.3.0.xpi",
+          "update_hash": "sha256:217e9db48e78f0b8aa4937228c3e8bf5290e542c520988bf6bbfd7756552d2ad",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
