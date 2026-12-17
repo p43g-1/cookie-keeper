@@ -31,6 +31,10 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "1.6.0",
+          "update_link": "https://p43g-1.github.io/cookie-keeper/cookie-keeper-1.6.0.xpi"
         }
       ]
     }
